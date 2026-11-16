@@ -1,12 +1,12 @@
 # Condiciones del Servicio de allEmu
 
-Última actualización: 10 de octubre de 2026
+Última actualización: 15 de noviembre de 2026
 
 Al descargar o usar allEmu, aceptas estas condiciones.
 
 ## 1. Qué es allEmu
 
-allEmu es un emulador de escritorio gratuito y de código abierto, distribuido
+allEmu es un emulador de escritorio gratuito, distribuido
 bajo la licencia **GNU GPL-3.0 o posterior**. Dicha licencia rige el uso, la
 copia, la modificación y la redistribución del software; estas condiciones no
 la restringen.

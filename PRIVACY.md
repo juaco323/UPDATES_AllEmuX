@@ -1,8 +1,8 @@
 # Política de Privacidad de allEmu
 
-Última actualización: 14 de octubre de 2026
+Última actualización: 15 de noviembre de 2026
 
-allEmu es un emulador de escritorio gratuito y de código abierto. **No tiene
+allEmu es un emulador de escritorio gratuito. **No tiene
 cuentas de usuario propias, no recopila telemetría ni estadísticas de uso y no
 tiene servidores propios que almacenen tus datos.** Todo lo que configuras (ROMs,
 partidas guardadas, carátulas, ajustes, tiempo de juego) permanece en tu
@@ -56,6 +56,20 @@ para esto: es Discord quien lo muestra a tus contactos, según la
 
 Puedes desactivarlo en **Ajustes → Interfaz → Estado en Discord**. Al cerrar el
 juego o la aplicación, el estado se elimina.
+
+## Sitio web (allemu.vercel.app)
+
+El sitio web de allEmu solo muestra información y enlaces de descarga. **No
+tiene cuentas, formularios, cookies, publicidad ni herramientas de analítica.**
+
+- **Alojamiento:** el sitio está alojado en Vercel, que como cualquier servidor
+  web puede registrar datos técnicos de la visita (como tu dirección IP), según
+  su [política de privacidad](https://vercel.com/legal/privacy-policy).
+- **Lista de versiones:** al abrir la página, tu navegador consulta a GitHub
+  (`api.github.com`) las versiones publicadas. Las descargas del instalador
+  también se hacen desde GitHub.
+- **Tema claro u oscuro:** si cambias el tema, la preferencia se guarda solo en
+  tu navegador (`localStorage`) y no se envía a ningún lado.
 
 ## Datos almacenados en tu computadora
 
