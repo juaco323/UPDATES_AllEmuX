@@ -2,6 +2,8 @@
 
 Canal de actualizaciones de **allEmu** (Tauri updater + hosting estático en Render).
 
+**Web oficial y descarga: [allemu.vercel.app](https://allemu.vercel.app)**
+
 ## Qué va acá
 
 | Archivo | Uso |
