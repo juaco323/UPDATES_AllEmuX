@@ -1,15 +1,15 @@
 {
-  "version": "0.2.30",
-  "notes": "Versión 0.2.30: en Linux la interfaz va fluida con teclado, mouse y mando (cada movimiento pasó de ~150 ms a ~28 ms).",
-  "pub_date": "2026-12-18T03:17:01Z",
+  "version": "0.2.31",
+  "notes": "Versión 0.2.31: en Linux «Actualizar» funciona en Fedora reciente y pide una sola vez la contraseña de tu usuario.",
+  "pub_date": "2026-12-18T04:18:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGRUUFczbFdtOEEwb1k0UmFuakRpNm1TaFZxMzRjaGdZWXg3US9VOEdMUmxDc01BeldIeldxeFQxZnI4RWdPRklhcEJIZHYyRXJrNFY1SE9ETVYwQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzNzI3CWZpbGU6YWxsRW11XzAuMi4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMwClVNaWJZQmRkOGhPYlhudnVBelpqVDJ5ZG1tbStTSUw0bXJuc0Nrd2ptMlcvUFNZYXFvQitzb1pVQUNtN0I4SG0yeFJLN3U1QVRTa2Z3S2UrUU5ncENBPT0K",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.30/allEmu_0.2.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGVBZm04M3RwNHZ1c292UXZtUUp3WGgzL1lKbHNrU1NhbFBkSDhwRXh4cnlVUjhiNUZUajVxL1Bxcy9tdFZXQThKRWl5V3k0N3BiTXV5UDVqY0NESFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3NDE5CWZpbGU6YWxsRW11XzAuMi4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMxCldWNnk1bEwrQ1F1bXp0Zi90dWhSaGtaWjJ2di9MTnpyZ1lKREpJQ3BjNklnUFdFdEthV2tvdmZhWnYyam5VdEFPR2pWWm04Y2RSNVVOZWszNUdIQUNRPT0K",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.31/allEmu_0.2.31_x64-setup.exe"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGZBR0hnMFc4MldrVjRZWS8rbGRrVE53MVpRRWgvVkMvRVo3LzhpYUZPS1V0cmRHd0xoV3Bwejdld2JLV3B4U0ZYOEhSYmRnNUNxbmFXa3JhRklDSmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzMDI0CWZpbGU6YWxsRW11LTAuMi4zMC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzAKZXQvRWVXUmhZR1F2QkY0b0ZtR2h2M1JEZXMySTB5QVIycktKdXMvRHE3bmpvMXpoQjFNRWRkL0VnODdQc0htbGp3ZEFrSGRVL3BCaUh6NDlJM1Z2QlE9PQo=",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.30/allEmu-0.2.30-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGFMRDNjRlZncWEvcFpBR3lSeDVRSEhScDVXeVFWTkp5NjlzWnJTcTJBOFN4MHpjbGRmVEF5M05GRytVb0ZBaE5tOTZxR2hmcDJvblZqNE5TczNQcWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY2NTIxCWZpbGU6YWxsRW11LTAuMi4zMS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzEKa0ZNUGtkMFFjNTcvcDZrZnVPSW5NRGlIM2lHL3BoZjI0NUpYdENEb3oxSWxlMFpNZTJnNEJodHUyeDhZZHhmdkVwcVdkbGJtcHFOcGtZc0tlam54RGc9PQo=",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.31/allEmu-0.2.31-1.x86_64.rpm"
     }
   }
 }
