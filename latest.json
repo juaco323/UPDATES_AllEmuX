@@ -1,15 +1,15 @@
 {
-  "version": "0.2.29",
-  "notes": "Versión 0.2.29: los mods se manejan desde el menú de pausa (Pausa → Mods), con su imagen y descripción, y allEmu explica con mensajes claros por qué un mod no sirve antes de instalarlo. En N64 avisa que las texturas HD no se ven con gráficas Intel.",
-  "pub_date": "2026-12-18T00:21:22Z",
+  "version": "0.2.30",
+  "notes": "Versión 0.2.30: en Linux la interfaz va fluida con teclado, mouse y mando (cada movimiento pasó de ~150 ms a ~28 ms).",
+  "pub_date": "2026-12-18T03:17:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFgrLzIwaFd1RDlQUHFrY1FIN3NOZ2xkVmZHb3graFdrcHNyT0cyWTU4MmZzLzRGLy9ZYlFnZkpYN1Vzdlc0QU5wMHVUdWFjT2FDZTRaaFBsanVrZEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzMjAwCWZpbGU6YWxsRW11XzAuMi4yOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI5Cm50bDV2RVpKVzZtbG15RU8xcWp0by9Selp2KzBUMytyQnFFZFYyWjBXME1TVG80UEZldDJlRm5JdjRGZzV4L0RNYm54TmtSNkZjUTJSV0UwdWpiNkFRPT0K",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.29/allEmu_0.2.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGRUUFczbFdtOEEwb1k0UmFuakRpNm1TaFZxMzRjaGdZWXg3US9VOEdMUmxDc01BeldIeldxeFQxZnI4RWdPRklhcEJIZHYyRXJrNFY1SE9ETVYwQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzNzI3CWZpbGU6YWxsRW11XzAuMi4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMwClVNaWJZQmRkOGhPYlhudnVBelpqVDJ5ZG1tbStTSUw0bXJuc0Nrd2ptMlcvUFNZYXFvQitzb1pVQUNtN0I4SG0yeFJLN3U1QVRTa2Z3S2UrUU5ncENBPT0K",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.30/allEmu_0.2.30_x64-setup.exe"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGUwMjk0c3ZINmUydmVsZWdYU2lDcmtrNkh4MndDOHNtUW9IVW5sKzdXQlo2YVh4ZmpJZGhBRnJ2NVEzSWoyZWpwamZ2ajd2STRhTGhsdFk0N0pvd1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUyNjY5CWZpbGU6YWxsRW11LTAuMi4yOS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMjkKMzBuT3FQTXhuVk11d29EeUMwNmRzalZLejU3MDhQNGgxRWtya1dsanlPN1QvVUdjWitQYVhVNEVJTWVzd2h3YWR0R05sZDVQRDdFUmF1V1RTVnBLQUE9PQo=",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.29/allEmu-0.2.29-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGZBR0hnMFc4MldrVjRZWS8rbGRrVE53MVpRRWgvVkMvRVo3LzhpYUZPS1V0cmRHd0xoV3Bwejdld2JLV3B4U0ZYOEhSYmRnNUNxbmFXa3JhRklDSmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzMDI0CWZpbGU6YWxsRW11LTAuMi4zMC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzAKZXQvRWVXUmhZR1F2QkY0b0ZtR2h2M1JEZXMySTB5QVIycktKdXMvRHE3bmpvMXpoQjFNRWRkL0VnODdQc0htbGp3ZEFrSGRVL3BCaUh6NDlJM1Z2QlE9PQo=",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.30/allEmu-0.2.30-1.x86_64.rpm"
     }
   }
 }
