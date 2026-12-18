@@ -1,15 +1,15 @@
 {
-  "version": "0.2.28",
-  "notes": "Versión 0.2.28: llega la pantalla Mods. Instala, activa y quita mods de cada juego desde la app: texturas, parches y traducciones, Riivolution, códigos, plugins y shaders de RetroArch, según lo que admite cada consola. Si el mod cambia la partida, haz antes una copia de tus tarjetas de memoria: se comparten con el juego original.",
-  "pub_date": "2026-12-17T20:21:43Z",
+  "version": "0.2.29",
+  "notes": "Versión 0.2.29: los mods se manejan desde el menú de pausa (Pausa → Mods), con su imagen y descripción, y allEmu explica con mensajes claros por qué un mod no sirve antes de instalarlo. En N64 avisa que las texturas HD no se ven con gráficas Intel.",
+  "pub_date": "2026-12-18T00:21:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFdKb3pGMnIyYk5TMkkyK2l3Rlp4TFFRdE1tb0p4Z1R3dUQrM2l1alZFb1RtUW1QcTNITE1yUHZxUTQzNStmdDBhTk9CM3B6SmtobUdNcFUyaDZURlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM4Nzk4CWZpbGU6YWxsRW11XzAuMi4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI4CmpjMmRQTDVsN0hCQzVDb1BiaVIxR3g2aGJvamxvZVRycEJjaGdVSTVhUnR2b1pZdGdpcVVpNE9HR1BoVVRLMzFUVFdHTXdCVjc2cmxERXNDZVo0bEF3PT0K",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.28/allEmu_0.2.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFgrLzIwaFd1RDlQUHFrY1FIN3NOZ2xkVmZHb3graFdrcHNyT0cyWTU4MmZzLzRGLy9ZYlFnZkpYN1Vzdlc0QU5wMHVUdWFjT2FDZTRaaFBsanVrZEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUzMjAwCWZpbGU6YWxsRW11XzAuMi4yOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjI5Cm50bDV2RVpKVzZtbG15RU8xcWp0by9Selp2KzBUMytyQnFFZFYyWjBXME1TVG80UEZldDJlRm5JdjRGZzV4L0RNYm54TmtSNkZjUTJSV0UwdWpiNkFRPT0K",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.29/allEmu_0.2.29_x64-setup.exe"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFp6RWxGY1U2SDlabEROUFRXVHVGMVB1eGliQnc1U255c1A2QzR2a2dOY2JTVXM0MnlobzBnWEFKa0FxU3h0eDhQeWlZVGpPSGo1Mjc0ekhHTVRlZkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3OTU2CWZpbGU6YWxsRW11LTAuMi4yOC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMjgKb2tVRUo2S0FIRnJ1ZEd6R1NPTDlqRXhtdmZyT3FNczVIYXNsSFI0YXVxVmhtTDlVV2RQemk5NnlmR3ZjcmFlN2h5NmJZcXZISlZ1U3dzMnpVanJGQVE9PQo=",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.28/allEmu-0.2.28-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGUwMjk0c3ZINmUydmVsZWdYU2lDcmtrNkh4MndDOHNtUW9IVW5sKzdXQlo2YVh4ZmpJZGhBRnJ2NVEzSWoyZWpwamZ2ajd2STRhTGhsdFk0N0pvd1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTUyNjY5CWZpbGU6YWxsRW11LTAuMi4yOS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMjkKMzBuT3FQTXhuVk11d29EeUMwNmRzalZLejU3MDhQNGgxRWtya1dsanlPN1QvVUdjWitQYVhVNEVJTWVzd2h3YWR0R05sZDVQRDdFUmF1V1RTVnBLQUE9PQo=",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.29/allEmu-0.2.29-1.x86_64.rpm"
     }
   }
 }
