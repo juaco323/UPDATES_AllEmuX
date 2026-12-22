@@ -1,11 +1,11 @@
 {
-  "version": "0.2.32",
-  "notes": "Mejoras en la biblioteca, las carátulas y el menú de pausa. Incluye selector de audio, diagnóstico gráfico y un canal de actualizaciones propio para Linux.",
-  "pub_date": "2026-12-22T21:34:56Z",
+  "version": "0.2.33",
+  "notes": "Nueve vistas con vista previa, mejoras en las carátulas y el menú de pausa, nuevos reflejos y sombras.",
+  "pub_date": "2026-12-22T23:15:36Z",
   "platforms": {
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFdDMTQ0M3ZsQm03aEJCVVN0MGhqTkM0QzlJUWRvYnlCUzBQNlJkaWdaSUNnbVFuVDJjdk1NTTZ1bEpXMmNhTHRJaG1pTVFzT2hDYjZHWlhMZ1ZSVlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1MjY3CWZpbGU6YWxsRW11LTAuMi4zMi0yLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzIKWDhRY0NxKzdUejY2VkpqaXhOMDU0eFpROVRqenlDYmJ5MEhuMVhlbTBrNEdMaXRqdENuTzRRc01pbGNmcGhBQnVwTnhjSDdiUEx4MDJkV1VPVXZCQVE9PQo=",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.32/allEmu-0.2.32-2.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFpGMmhuUUhpckFxR0dwNmVidE1iS3ZKWSsxK1M2QlVXSzRmZElROGpRZVBHRjg3RnlibnJWU0dYTEFkcEtXeENQSkRIMkRVQnF4YjFBVVJ2aERIQWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxMzE1CWZpbGU6YWxsRW11LTAuMi4zMy0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzMKK3U4V0M0U1M2NzdxNmxSVzBkK201UktzUnd6MmJnLzZ6SVFHajV4ZUoyM0c3aW9GeXUxdDBDZzBUd1RTTHNSWTd6WUwvVjlhYmJnazNzSXlUMjhSQVE9PQo=",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.33/allEmu-0.2.33-1.x86_64.rpm"
     }
   }
 }
