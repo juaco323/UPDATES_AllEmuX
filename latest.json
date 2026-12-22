@@ -1,15 +1,11 @@
 {
-  "version": "0.2.31",
-  "notes": "Versión 0.2.31: en Linux «Actualizar» funciona en Fedora reciente y pide una sola vez la contraseña de tu usuario.",
-  "pub_date": "2026-12-18T04:18:33Z",
+  "version": "0.2.32",
+  "notes": "Mejoras en la biblioteca, las carátulas y el menú de pausa. Incluye selector de audio, diagnóstico gráfico y un canal de actualizaciones propio para Linux.",
+  "pub_date": "2026-12-22T21:34:56Z",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGVBZm04M3RwNHZ1c292UXZtUUp3WGgzL1lKbHNrU1NhbFBkSDhwRXh4cnlVUjhiNUZUajVxL1Bxcy9tdFZXQThKRWl5V3k0N3BiTXV5UDVqY0NESFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3NDE5CWZpbGU6YWxsRW11XzAuMi4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMxCldWNnk1bEwrQ1F1bXp0Zi90dWhSaGtaWjJ2di9MTnpyZ1lKREpJQ3BjNklnUFdFdEthV2tvdmZhWnYyam5VdEFPR2pWWm04Y2RSNVVOZWszNUdIQUNRPT0K",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.31/allEmu_0.2.31_x64-setup.exe"
-    },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdGFMRDNjRlZncWEvcFpBR3lSeDVRSEhScDVXeVFWTkp5NjlzWnJTcTJBOFN4MHpjbGRmVEF5M05GRytVb0ZBaE5tOTZxR2hmcDJvblZqNE5TczNQcWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY2NTIxCWZpbGU6YWxsRW11LTAuMi4zMS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzEKa0ZNUGtkMFFjNTcvcDZrZnVPSW5NRGlIM2lHL3BoZjI0NUpYdENEb3oxSWxlMFpNZTJnNEJodHUyeDhZZHhmdkVwcVdkbGJtcHFOcGtZc0tlam54RGc9PQo=",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.31/allEmu-0.2.31-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFdDMTQ0M3ZsQm03aEJCVVN0MGhqTkM0QzlJUWRvYnlCUzBQNlJkaWdaSUNnbVFuVDJjdk1NTTZ1bEpXMmNhTHRJaG1pTVFzT2hDYjZHWlhMZ1ZSVlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1MjY3CWZpbGU6YWxsRW11LTAuMi4zMi0yLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzIKWDhRY0NxKzdUejY2VkpqaXhOMDU0eFpROVRqenlDYmJ5MEhuMVhlbTBrNEdMaXRqdENuTzRRc01pbGNmcGhBQnVwTnhjSDdiUEx4MDJkV1VPVXZCQVE9PQo=",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.32/allEmu-0.2.32-2.x86_64.rpm"
     }
   }
 }
