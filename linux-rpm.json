@@ -1,11 +1,11 @@
 {
-  "version": "0.2.34",
-  "notes": "Optimización de desenfoques y sondeos para WebKitGTK, correcciones de contraste en tema claro/oscuro, mejoras en selects nativos y pulido visual en todas las vistas de la biblioteca.",
-  "pub_date": "2026-12-22T23:33:00Z",
+  "version": "0.2.35",
+  "notes": "Corrige el bloqueo momentáneo al entrar al modo consola (WebKitGTK) y mantiene las optimizaciones de interfaz y vistas de biblioteca.",
+  "pub_date": "2026-12-22T23:50:00Z",
   "platforms": {
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFkzTUJtKzlLVGJSVW1TdGxKbHVLM01va0F1R0wwblZIQzFjS2ZUSWJDWGF1ajYrM1g4WVc0MWs0QW9JUGxFYlA1YkQ1enBRdThxSm1BcmNwK0ZoYUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgyMTE5CWZpbGU6YWxsRW11LTAuMi4zNC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzQKaHpNRWxVTC95akh3WXpubTBjU3Bya1Z0QU5hUkNyb3hlQ21DdFBWNFEzbEFUZThXdkZweG04V0x5V0F1NUp4WmhnWGZRM0hLcjhHNlg3VW1EVnVHREE9PQo=",
-      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.34/allEmu-0.2.34-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbnhHOGNHRnRmdFl4eG8yUEZGMThnZnRHS0Q5YkZwYTFOSjZPclN3dytldjJKWTZheEZLaTRKUEpkOHVrY05pNTJZRjdnTnpFeVZJc1JTOG13bW44bGRnMlE4M1RVaHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgyOTI1CWZpbGU6YWxsRW11LTAuMi4zNS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuMzUKeWdLd1hBTzVESnpnVUFNcHl5MGpFV1VobUtMV0hLM01VcjhQUDFxMHFudTV0SjhWVjFvaG1yUXFHMi9RUE9GNG1KN2h4cjRKckhvdVBjWjhzY0QxQUE9PQo=",
+      "url": "https://github.com/juaco323/UPDATES_AllEmuX/releases/download/v0.2.35/allEmu-0.2.35-1.x86_64.rpm"
     }
   }
 }
